@@ -1,48 +1,197 @@
-*{
-    
-    font-size: 1.2rem;
-    font-weight: 900;
+/* {
+  font-size: 1.2rem;
+  font-weight: 900;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
-.intro{
-    text-align:center;
-}
-
-img{
-    border-radius: 50%;
-}
-h2{
-    font-size: 40px;
-    text-align: center;
+.intro {
+  text-align: center;
 }
 
-.intro>h1{
-text-transform:uppercase;
-font-size:2rem;
+img {
+  border-radius: 50%;
+}
+h2 {
+  font-size: 40px;
+  text-align: center;
 }
 
-.others>h2{
-    text-align: center;
+.dp {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  border: 5px solid #2563eb;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+.intro > h1 {
+  text-transform: uppercase;
+  font-size: 2rem;
 }
 
-.soft>h2{
-    text-align: center;
+.others > h2 {
+  text-align: center;
 }
 
-.skills>h2{
-    text-align: center;
+.soft > h2 {
+  text-align: center;
 }
 
-.projects>h2{
-    text-align: center;
-
+.skills > h2 {
+  text-align: center;
 }
 
-.education>h2{
-    text-align: center;
+.projects > h2 {
+  text-align: center;
 }
 
-.experience>h2{
-    text-align: center;
+.education > h2 {
+  text-align: center;
+}
 
+.experience > h2 {
+  text-align: center;
+}
+/
+/* Reset and base styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
 
+body {
+  background: linear-gradient(135deg, #eef2ff, #f8fafc);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #1e293b;
+  line-height: 1.6;
+  padding: 40px 20px;
+}
+
+/* Main container effect */
+body > div {
+  max-width: 900px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+body > div:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
+}
+
+/* Intro section */
+.intro {
+  text-align: center;
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: white;
+  padding: 40px;
+  border-radius: 12px;
+}
+
+.intro h1 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+/* Profile image */
+.dp {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 5px solid white;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Section headings */
+h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #2563eb;
+  border-bottom: 3px solid #2563eb;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Paragraph */
+p {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #475569;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+thead {
+  background: #2563eb;
+  color: white;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: left;
+  font-size: 15px;
+}
+
+tbody tr {
+  border-bottom: 1px solid #e2e8f0;
+  transition: 0.2s;
+}
+
+tbody tr:hover {
+  background: #f1f5f9;
+}
+
+/* Lists */
+ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+li {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #334155;
+}
+
+/* Links */
+a {
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+a:hover {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+
+/* Horizontal lines */
+hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #2563eb, transparent);
+  margin: 30px auto;
+  width: 80%;
+}
+
+/* Section spacing */
+.education,
+.projects,
+.skills,
+.soft,
+.others {
+  margin-top: 10px;
 }
